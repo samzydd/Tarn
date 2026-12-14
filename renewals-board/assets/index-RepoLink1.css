@@ -6,3 +6,7 @@ html,body{overflow-y:hidden}
 @media (max-height:700px){html,body{overflow-y:auto}}
 .sb-nav{min-height:0;overflow-y:auto;scrollbar-width:none}
 .sb-nav::-webkit-scrollbar{display:none}
+
+/* GitHub source link */
+.icon-btn--gh{color:#78716a;text-decoration:none}
+.icon-btn--gh:hover,.icon-btn--gh:focus-visible{color:#fafaf9}
